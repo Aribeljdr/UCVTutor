@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(start login.html)",
+      "Bash(start register.html)",
+      "Bash(start dashboard.html)",
+      "Bash(start demo-chat.html)",
+      "Bash(start index.html)",
+      "Bash(copy login-clean.html index-clean.html)",
+      "Bash(start index-clean.html)",
+      "Bash(start dashboard-clean.html)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
